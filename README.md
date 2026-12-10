@@ -55,6 +55,3 @@ The AI model may require an internet connection during its initial download. No 
 
 The forecasting analysis is based on limited historical observations. Financing definitions differ across sectors, and clustering represents financing size rather than credit risk. AI-generated responses require verification against source documents. End-to-end local RAG testing remains incomplete.
 
-## Disclaimer
-
-This application was developed for academic purposes as part of DATA 624. It does not represent an official World Bank analytical product or financial recommendation.
